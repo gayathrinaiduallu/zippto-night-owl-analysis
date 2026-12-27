@@ -1,4 +1,21 @@
-data_raw/
+# Temporary database created by run_all.py
 zippto.duckdb
+*.duckdb
+*.duckdb.wal
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
