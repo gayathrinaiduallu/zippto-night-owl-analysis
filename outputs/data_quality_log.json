@@ -1,0 +1,73 @@
+{
+ "raw_rows": 340249,
+ "city_variants": [
+  [
+   "Bengaluru",
+   80300
+  ],
+  [
+   "Mumbai",
+   72839
+  ],
+  [
+   "Gurugram",
+   42640
+  ],
+  [
+   "Hyderabad",
+   42111
+  ],
+  [
+   "Bombay",
+   15687
+  ],
+  [
+   "mumbai",
+   15577
+  ],
+  [
+   "bengaluru ",
+   11624
+  ],
+  [
+   "Bangalore",
+   11578
+  ],
+  [
+   "BLR",
+   11501
+  ],
+  [
+   "Gurgaon",
+   9228
+  ],
+  [
+   "gurugram",
+   9088
+  ],
+  [
+   "hyderabad ",
+   9041
+  ],
+  [
+   "Hyd",
+   9035
+  ]
+ ],
+ "city_null_after_map": 0,
+ "city_rows_fixed": 102359,
+ "utc_rows": 102224,
+ "utc_rows_hour_changes_bucket": 17710,
+ "dup_rows_removed": 3702,
+ "rows_after_dedup": 336547,
+ "test_rows_raw": 917,
+ "test_rows_removed_after_dedup": 900,
+ "dup_pairs_all_app_plus_legacy": 1547,
+ "dup_pairs_ts_mismatch_after_tz_fix": 0,
+ "rows_after_test_removal": 335647,
+ "status_CANCELLED": 8661,
+ "status_REFUNDED": 10005,
+ "status_DELIVERED": 316981,
+ "refund_rows_link_ok": 10005,
+ "delivered_clean": 316981
+}

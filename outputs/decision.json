@@ -1,0 +1,293 @@
+{
+ "stores": [
+  {
+   "city": "Bengaluru",
+   "store_id": "SBEN00",
+   "night_orders": 2517,
+   "var_cm": 122847.4,
+   "store_cost": 128800.0,
+   "cm_after_store": -5952.6,
+   "orders_per_night": 44.9,
+   "breakeven_orders": 2639.0
+  },
+  {
+   "city": "Bengaluru",
+   "store_id": "SBEN01",
+   "night_orders": 2588,
+   "var_cm": 129436.6,
+   "store_cost": 128800.0,
+   "cm_after_store": 636.6,
+   "orders_per_night": 46.2,
+   "breakeven_orders": 2575.3
+  },
+  {
+   "city": "Bengaluru",
+   "store_id": "SBEN02",
+   "night_orders": 2494,
+   "var_cm": 121944.4,
+   "store_cost": 128800.0,
+   "cm_after_store": -6855.6,
+   "orders_per_night": 44.5,
+   "breakeven_orders": 2634.2
+  },
+  {
+   "city": "Bengaluru",
+   "store_id": "SBEN03",
+   "night_orders": 2471,
+   "var_cm": 123155.9,
+   "store_cost": 128800.0,
+   "cm_after_store": -5644.1,
+   "orders_per_night": 44.1,
+   "breakeven_orders": 2584.2
+  },
+  {
+   "city": "Gurugram",
+   "store_id": "SGUR00",
+   "night_orders": 1269,
+   "var_cm": 61383.4,
+   "store_cost": 128800.0,
+   "cm_after_store": -67416.6,
+   "orders_per_night": 22.7,
+   "breakeven_orders": 2662.7
+  },
+  {
+   "city": "Gurugram",
+   "store_id": "SGUR01",
+   "night_orders": 1340,
+   "var_cm": 61363.2,
+   "store_cost": 128800.0,
+   "cm_after_store": -67436.8,
+   "orders_per_night": 23.9,
+   "breakeven_orders": 2812.6
+  },
+  {
+   "city": "Gurugram",
+   "store_id": "SGUR02",
+   "night_orders": 1308,
+   "var_cm": 64565.2,
+   "store_cost": 128800.0,
+   "cm_after_store": -64234.8,
+   "orders_per_night": 23.4,
+   "breakeven_orders": 2609.3
+  },
+  {
+   "city": "Gurugram",
+   "store_id": "SGUR03",
+   "night_orders": 1322,
+   "var_cm": 62508.3,
+   "store_cost": 128800.0,
+   "cm_after_store": -66291.7,
+   "orders_per_night": 23.6,
+   "breakeven_orders": 2724.0
+  },
+  {
+   "city": "Hyderabad",
+   "store_id": "SHYD00",
+   "night_orders": 1260,
+   "var_cm": 60986.5,
+   "store_cost": 128800.0,
+   "cm_after_store": -67813.5,
+   "orders_per_night": 22.5,
+   "breakeven_orders": 2661.0
+  },
+  {
+   "city": "Hyderabad",
+   "store_id": "SHYD01",
+   "night_orders": 1263,
+   "var_cm": 62729.8,
+   "store_cost": 128800.0,
+   "cm_after_store": -66070.2,
+   "orders_per_night": 22.6,
+   "breakeven_orders": 2593.3
+  },
+  {
+   "city": "Hyderabad",
+   "store_id": "SHYD02",
+   "night_orders": 1240,
+   "var_cm": 61779.4,
+   "store_cost": 128800.0,
+   "cm_after_store": -67020.6,
+   "orders_per_night": 22.1,
+   "breakeven_orders": 2585.2
+  },
+  {
+   "city": "Hyderabad",
+   "store_id": "SHYD03",
+   "night_orders": 1298,
+   "var_cm": 65808.0,
+   "store_cost": 128800.0,
+   "cm_after_store": -62992.0,
+   "orders_per_night": 23.2,
+   "breakeven_orders": 2540.5
+  },
+  {
+   "city": "Mumbai",
+   "store_id": "SMUM00",
+   "night_orders": 2169,
+   "var_cm": 106967.3,
+   "store_cost": 128800.0,
+   "cm_after_store": -21832.7,
+   "orders_per_night": 38.7,
+   "breakeven_orders": 2611.7
+  },
+  {
+   "city": "Mumbai",
+   "store_id": "SMUM01",
+   "night_orders": 2248,
+   "var_cm": 106810.3,
+   "store_cost": 128800.0,
+   "cm_after_store": -21989.7,
+   "orders_per_night": 40.1,
+   "breakeven_orders": 2710.8
+  },
+  {
+   "city": "Mumbai",
+   "store_id": "SMUM02",
+   "night_orders": 2311,
+   "var_cm": 114261.8,
+   "store_cost": 128800.0,
+   "cm_after_store": -14538.2,
+   "orders_per_night": 41.3,
+   "breakeven_orders": 2605.0
+  },
+  {
+   "city": "Mumbai",
+   "store_id": "SMUM03",
+   "night_orders": 2245,
+   "var_cm": 102739.1,
+   "store_cost": 128800.0,
+   "cm_after_store": -26060.9,
+   "orders_per_night": 40.1,
+   "breakeven_orders": 2814.5
+  }
+ ],
+ "city": [
+  {
+   "city": "Bengaluru",
+   "night_orders": 10070,
+   "var_cm": 497384.0,
+   "store_cost": 515200.0,
+   "cm_after_store": -17816.0
+  },
+  {
+   "city": "Gurugram",
+   "night_orders": 5239,
+   "var_cm": 249820.0,
+   "store_cost": 515200.0,
+   "cm_after_store": -265380.0
+  },
+  {
+   "city": "Hyderabad",
+   "night_orders": 5061,
+   "var_cm": 251304.0,
+   "store_cost": 515200.0,
+   "cm_after_store": -263896.0
+  },
+  {
+   "city": "Mumbai",
+   "night_orders": 8973,
+   "var_cm": 430778.0,
+   "store_cost": 515200.0,
+   "cm_after_store": -84422.0
+  }
+ ],
+ "total": {
+  "night_orders": 29343.0,
+  "var_cm": 1429287.0,
+  "store_cost": 2060800.0,
+  "cm_after_store": -631513.0
+ },
+ "close_HG_saving_8wk": 529276.1262,
+ "close_negative_stores": {
+  "n": 15,
+  "saving_8wk": 632150.0459999999
+ },
+ "refund_sens": [
+  {
+   "is_night": false,
+   "cm": 97.17427785265596,
+   "cm_ref22": 94.88292634312914,
+   "cm_ref100": 86.75904371844302,
+   "refund_per_order": 10.415234134212474
+  },
+  {
+   "is_night": true,
+   "cm": -21.521774515216634,
+   "cm_ref22": -24.363325195106185,
+   "cm_ref100": -34.43791396926016,
+   "refund_per_order": 12.916139454043552
+  }
+ ],
+ "by_night_hour": [
+  {
+   "hr": 0,
+   "n": 12281,
+   "var_cm": 48.85
+  },
+  {
+   "hr": 1,
+   "n": 8796,
+   "var_cm": 48.2
+  },
+  {
+   "hr": 2,
+   "n": 5303,
+   "var_cm": 48.93
+  },
+  {
+   "hr": 3,
+   "n": 2963,
+   "var_cm": 49.24
+  }
+ ],
+ "scenario_fee_reinstated": [
+  {
+   "city": "Bengaluru",
+   "orders_8wk": 9552,
+   "var_cm": 590630,
+   "store_cost": 515200.0,
+   "net": 75430,
+   "cm_per_order": 7.9,
+   "orders_per_store_night": 42.6
+  },
+  {
+   "city": "Gurugram",
+   "orders_8wk": 4727,
+   "var_cm": 288698,
+   "store_cost": 515200.0,
+   "net": -226502,
+   "cm_per_order": -47.92,
+   "orders_per_store_night": 21.1
+  },
+  {
+   "city": "Hyderabad",
+   "orders_8wk": 4809,
+   "var_cm": 304329,
+   "store_cost": 515200.0,
+   "net": -210871,
+   "cm_per_order": -43.85,
+   "orders_per_store_night": 21.5
+  },
+  {
+   "city": "Mumbai",
+   "orders_8wk": 8220,
+   "var_cm": 509114,
+   "store_cost": 515200.0,
+   "net": -6086,
+   "cm_per_order": -0.74,
+   "orders_per_store_night": 36.7
+  }
+ ],
+ "scenario_fee_reinstated_total": {
+  "orders_8wk": 27308.0,
+  "var_cm": 1692771.0,
+  "store_cost": 2060800.0,
+  "net": -368029.0
+ },
+ "scenario_keep_BLR_MUM": {
+  "var_cm": 1099744.0,
+  "store_cost": 1030400.0,
+  "net": 69344.0
+ },
+ "current_total_net": -631514.0
+}
