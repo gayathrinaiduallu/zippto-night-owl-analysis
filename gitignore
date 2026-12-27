@@ -1,0 +1,4 @@
+data_raw/
+zippto.duckdb
+__pycache__/
+*.pyc
